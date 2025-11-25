@@ -1,0 +1,28 @@
+{
+  "id": "exp-XXXX",
+  "title": "",
+  "hypothesis": "",
+  "target_audience": "",
+  "proposed_change": "",
+  "expected_outcome": "",
+  "rationale": "",
+  "ice_score": {
+    "impact": null,
+    "confidence": null,
+    "ease": null
+  },
+  "category": "acquisition",
+  "tags": [],
+  "status": "backlog",
+  "created_at": "",
+  "started_at": null,
+  "completed_at": null,
+  "success_criteria": "",
+  "testing_method": "",
+  "target_sample_size": null,
+  "target_duration_days": null,
+  "results": null,
+  "learnings": "",
+  "owner": "",
+  "related_experiments": []
+}

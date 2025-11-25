@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:www.anthropic.com)",
+      "WebFetch(domain:growthmethod.com)",
+      "WebFetch(domain:userpilot.com)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
